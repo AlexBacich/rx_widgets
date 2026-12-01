@@ -1,7 +1,8 @@
 name: rx_widgets
 description: A package with stream based Flutter Widgets that facilitate an reactive programming style.
 version: 5.0.0
-homepage: https://github.com/escamoteur/rx_widgets
+homepage: https://github.com/AlexBacich/rx_widgets
+repository: https://github.com/AlexBacich/rx_widgets
 environment:
   sdk: ^3.13.0
   flutter: '>=3.47.0'
