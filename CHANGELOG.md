@@ -1,5 +1,17 @@
 ## Release Date
-* 24.09.2025
+* 01.12.2026
+
+## [5.0.0] - 01.12.2026
+BREAKING CHANGE:
+- Moved from `package:flutter/material.dart` and `package:flutter/cupertino.dart` (deprecated since Flutter 3.47)
+  to the standalone `material_ui` and `cupertino_ui` packages.
+- Minimum versions are now Flutter 3.47 and Dart 3.13.
+
+Other changes:
+- When a reactive widget gets no `initialData` and its stream is an rxdart `ValueStream` that already has a value,
+  that value is shown on the first frame instead of the placeholder. This avoids a one-frame spinner and the layout jumps.
+- `ReactiveBaseWidget` now chooses the iOS spinner from `defaultTargetPlatform`, the same way
+  `RxSpinner`, `RxLoader` and `RxCommandBuilder` already do.
 
 ## [4.3.0] - 24.09.2025
 - Added ReactiveWidget8 and ReactiveWidget9 for handling 8 and 9 reactive streams respectively

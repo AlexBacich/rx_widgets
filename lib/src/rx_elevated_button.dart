@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rx_command/rx_command.dart';
 
 /// A reimplementation of a  `ElevatedButton` where the `onPressed` is replaced with `rxCommand`

@@ -8,3 +8,6 @@ packages
 pubspec.lock
 example/ios/Flutter/flutter_export_environment.sh
 build/
+**/ios/Flutter/ephemeral/
+*.iml
+doc/api/

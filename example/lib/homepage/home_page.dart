@@ -1,11 +1,9 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rx_widget_demo/homepage/weather_list_view.dart';
 import 'package:rx_widget_demo/keys.dart';
 import 'package:rx_widget_demo/model_provider.dart';
 import 'package:rx_widget_demo/service/weather_entry.dart';
 import 'package:rx_widgets/rx_widgets.dart';
-
-// ignore_for_file: deprecated_member_use
 
 const noResultsText = 'No matching city data found. Try refining search.';
 

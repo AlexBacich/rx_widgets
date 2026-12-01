@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rx_widget_demo/keys.dart';
 import 'package:rx_widget_demo/service/weather_entry.dart';
 import 'package:rx_widget_demo/weather_icons.dart';

@@ -16,6 +16,12 @@ and [RxCommands](https://github.com/escamoteur/rx_command).
 
 Add to your `pubspec.yaml` dependencies to  `rx_widgets`
 
+Version 5.0.0 and later need Flutter 3.47+ and are built on the standalone
+[material_ui](https://pub.dev/packages/material_ui) and [cupertino_ui](https://pub.dev/packages/cupertino_ui) packages.
+Your app has to import `package:material_ui/material_ui.dart` instead of the deprecated `package:flutter/material.dart`.
+Otherwise rx_widgets won't see your app's theme. If your app still uses `package:flutter/material.dart`, stay on
+`rx_widgets: ^4.3.0`.
+
 ## Widgets Available
 - [RxElevatedButton](#rxelevatedbutton)
 - [RxText](#rxtext)
